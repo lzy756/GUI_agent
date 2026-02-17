@@ -1,0 +1,41 @@
+# ============================================================
+# GUI Agent - .gitattributes
+# 统一行尾与 diff 策略
+# ============================================================
+
+# -------------------- 默认行为 --------------------
+# 自动检测文本文件并规范化行尾
+* text=auto
+
+# -------------------- 明确文本文件 --------------------
+*.py        text diff=python
+*.pyi       text diff=python
+*.md        text diff=markdown
+*.txt       text
+*.yaml      text
+*.yml       text
+*.toml      text
+*.cfg       text
+*.ini       text
+*.json      text
+*.lock      text -diff
+*.sh        text eol=lf
+*.bat       text eol=crlf
+
+# -------------------- 二进制文件 --------------------
+*.png       binary
+*.jpg       binary
+*.jpeg      binary
+*.gif       binary
+*.ico       binary
+*.whl       binary
+*.gz        binary
+*.zip       binary
+*.tar       binary
+*.pdf       binary
+
+# -------------------- 导出忽略 --------------------
+# git archive 时排除的文件
+.gitattributes  export-ignore
+.gitignore      export-ignore
+.claude/        export-ignore

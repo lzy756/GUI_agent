@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gui-agent"
+version = "0.1.0"
+description = "CLI visual recognition agent using monitor screenshots and OpenAI-compatible APIs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "openai>=1.40.0",
+  "mss>=9.0.1",
+  "pyyaml>=6.0.1",
+  "Pillow>=10.0.0",
+]
+
+[project.scripts]
+gui-agent = "gui_agent.main:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,84 @@
+# ============================================================
+# GUI Agent - .gitignore
+# Python CLI Agent Project (uv + setuptools)
+# ============================================================
+
+# -------------------- Python 核心 --------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# -------------------- 虚拟环境 --------------------
+.venv/
+venv/
+ENV/
+
+# -------------------- 打包与构建 --------------------
+dist/
+build/
+*.egg-info/
+*.egg
+*.whl
+MANIFEST
+
+# -------------------- 敏感配置 --------------------
+# config.yaml 包含 API 密钥，绝对不能泄露！
+config.yaml
+.env
+.env.*
+!.env.example
+github-mcp.json
+
+# -------------------- IDE / 编辑器 --------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# -------------------- Claude Code --------------------
+.claude/settings.local.json
+
+# -------------------- 操作系统 --------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*.directory
+
+# -------------------- 日志与运行时 --------------------
+*.log
+logs/
+
+# -------------------- 测试与覆盖率 --------------------
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# -------------------- 类型检查 --------------------
+.mypy_cache/
+.pytype/
+.pyre/
+
+# -------------------- 截图临时输出 --------------------
+screenshots/
+*.png
+*.jpg
+*.jpeg
+!docs/**/*.png
+!docs/**/*.jpg

@@ -1,0 +1,9 @@
+﻿api_base_url: "https://api.openai.com/v1"
+api_key: "YOUR_API_KEY"
+model: "gpt-4o-mini"
+timeout: 60
+max_rounds: 8
+temperature: 0.2
+monitor_id: 1
+enable_thinking: true
+trust_env_proxy: false
